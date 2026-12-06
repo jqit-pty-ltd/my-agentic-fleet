@@ -1,0 +1,123 @@
+{
+  "id": "fleet-target",
+  "zones": [
+    {
+      "id": "dev",
+      "label": "Your Devices",
+      "items": [
+        {
+          "id": "c8",
+          "text": "C8 Phone, Browser",
+          "change": "new"
+        },
+        {
+          "id": "c1",
+          "text": "C1 VS Code"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "label": "Front Door",
+      "change": "new",
+      "items": [
+        {
+          "id": "c10",
+          "text": "C10 Tunnel",
+          "change": "new"
+        }
+      ]
+    },
+    {
+      "id": "pc",
+      "label": "Your Own PC (VM)",
+      "change": "changed",
+      "items": [
+        {
+          "id": "c11",
+          "text": "C11 Happier",
+          "change": "new"
+        },
+        {
+          "id": "c2",
+          "text": "C2 Architect"
+        },
+        {
+          "id": "c3",
+          "text": "C3 Orchestrator"
+        },
+        {
+          "id": "c4",
+          "text": "C4 Workers"
+        }
+      ]
+    },
+    {
+      "id": "hands",
+      "label": "Hands",
+      "items": [
+        {
+          "id": "c5",
+          "text": "C5 Agent CLIs",
+          "change": "changed"
+        }
+      ]
+    },
+    {
+      "id": "brain",
+      "label": "Brain (AI Models)",
+      "items": [
+        {
+          "id": "c7",
+          "text": "C7 Vendor Models"
+        },
+        {
+          "id": "c13",
+          "text": "C13 Local Model",
+          "change": "new"
+        }
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "id": "F-08",
+      "from": "c8",
+      "to": "c10",
+      "label": "HTTPS, sign in",
+      "change": "new"
+    },
+    {
+      "id": "F-09",
+      "from": "c10",
+      "to": "c11",
+      "label": "Tunnel (TLS)",
+      "change": "new"
+    },
+    {
+      "id": "F-01",
+      "from": "c1",
+      "to": "c2",
+      "label": "Dev tunnel (TLS)"
+    },
+    {
+      "id": "F-04",
+      "from": "c4",
+      "to": "c5",
+      "label": "Runs"
+    },
+    {
+      "id": "F-05",
+      "from": "c5",
+      "to": "c7",
+      "label": "HTTPS"
+    },
+    {
+      "id": "F-11",
+      "from": "c5",
+      "to": "c13",
+      "label": "Local call",
+      "change": "new"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "fleet-current",
+  "zones": [
+    {
+      "id": "dev",
+      "label": "Your Devices",
+      "items": [
+        {
+          "id": "c1",
+          "text": "C1 VS Code"
+        }
+      ]
+    },
+    {
+      "id": "pc",
+      "label": "Your Own PC",
+      "items": [
+        {
+          "id": "c2",
+          "text": "C2 Architect"
+        },
+        {
+          "id": "c3",
+          "text": "C3 Orchestrator"
+        },
+        {
+          "id": "c4",
+          "text": "C4 Workers"
+        }
+      ]
+    },
+    {
+      "id": "hands",
+      "label": "Hands (Agent Programs)",
+      "items": [
+        {
+          "id": "c5",
+          "text": "C5 Claude Code"
+        },
+        {
+          "id": "c6",
+          "text": "C6 Codex"
+        }
+      ]
+    },
+    {
+      "id": "brain",
+      "label": "Brain (AI Models)",
+      "items": [
+        {
+          "id": "c7",
+          "text": "C7 Claude and OpenAI Models"
+        }
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "id": "F-01",
+      "from": "c1",
+      "to": "c2",
+      "label": "Dev tunnel (TLS)"
+    },
+    {
+      "id": "F-04",
+      "from": "c4",
+      "to": "c5",
+      "label": "Runs"
+    },
+    {
+      "id": "F-05",
+      "from": "c4",
+      "to": "c6",
+      "label": "Runs"
+    },
+    {
+      "id": "F-06",
+      "from": "c5",
+      "to": "c7",
+      "label": "HTTPS"
+    },
+    {
+      "id": "F-07",
+      "from": "c6",
+      "to": "c7",
+      "label": "HTTPS"
+    }
+  ]
+}
