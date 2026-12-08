@@ -1,4 +1,4 @@
-<h1><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/my-agentic-fleet-mark-on-dark.svg"><img align="right" height="84" src="docs/brand/my-agentic-fleet-mark-on-light.svg" alt="My Agentic Fleet"></picture>My Agentic Fleet</h1>
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset="docs/brand/my-agentic-fleet-mark-moving-on-dark.svg"><img align="right" height="84" src="docs/brand/my-agentic-fleet-mark-moving-on-light.svg" alt="My Agentic Fleet"></picture>My Agentic Fleet</h1> <!-- language-ok: the HTML media feature name -->
 
 **Your own team of AI agents, on your own PC.** You say what you want. It plans the work. It does the work.
 
