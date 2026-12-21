@@ -47,6 +47,12 @@ You
 
 - **The workers** each do one task. They build, test and report back.
 
+### How a product is released
+
+A product goes down one road before it is public. Four gates check it on the way. Only the last part of the road is public.
+
+<img src="docs/release/release-road.svg" width="100%" alt="A clockwise loop of thirteen release stages for My Agentic Fleet, coloured by data class. Restricted, red: build, dogfooding, release candidate, unwire. Confidential, orange: Gate 1 declassification scan, synthetic reset. Internal, yellow: Gate 2 declassification scan, Gate 3 quality assurance, release dry run, owner sign-off, Gate 4 secret scanning. Public, green: general availability, post-release feedback. Each stage is labelled human, robot agent or automated. Two red arrows return to the start. A strip below gives each class its audience and where it stops. A dot travels the loop."> <!-- language-ok: the approved text alternative of the picture, one attribute that cannot be split -->
+
 ### Your data
 
 | Question | Answer | Why |
